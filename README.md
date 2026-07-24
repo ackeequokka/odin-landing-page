@@ -2,7 +2,7 @@
 
 ### **Project goal:**
 
-Creating a landing page using learned `html` and `css`.
+Create a landing page using learnt `html` and `css`.
 
 ### **Structure:**
 
