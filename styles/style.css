@@ -1,0 +1,45 @@
+@import "./colors.css";
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background-color: var(--color-neutral-950);
+  color: var(--color-neutral-100);
+  font-family: Inter, Roboto, sans-serif;
+}
+
+.index-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 32px;
+  background-color: var(--color-neutral-900);
+  border: 1px var(--color-neutral-800) solid;
+  box-shadow: 0px 4px 80px 0px var(--color-neutral-900);
+}
+
+.navbar-list {
+  display: flex;
+  list-style-type: none;
+  gap: 16px;
+}
+
+.navbar-list-button {
+  background-color: var(--color-neutral-800);
+  padding: 12px;
+  border: 1px var(--color-neutral-700) solid;
+  border-radius: 12px;
+  transition: 0.4s;
+}
+
+.navbar-list-button:hover {
+  background-color: var(--color-rose-500);
+  border-color: var(--color-rose-400);
+  box-shadow: 0px 0px 4px 0px rgba(255, 32, 86, 0.2);
+  cursor: pointer;
+  transition: 0.2s ease-in;
+  color: var(--color-neutral-50);
+  transform: scale(1.02);
+}
