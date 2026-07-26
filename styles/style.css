@@ -1,90 +1,85 @@
 @import "./colors.css";
 
 * {
-  margin: 0;
-  padding: 0;
-  font-family: Inter, Roboto, sans-serif;
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
 }
 
-html {
-  background-color: var(--color-neutral-950);
-  color: var(--color-neutral-100);
-  font-family: Inter, Roboto, sans-serif;
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
 }
 
 body {
   display: flex;
   flex-direction: column;
+  font-family: Inter, Roboto, sans-serif;
+}
+
+/* Flex */
+.index-header,
+.first-section,
+.index-header-left,
+.index-header-right,
+.index-header-right ul {
+  display: flex;
+  align-items: center;
 }
 
 .index-header {
-  display: flex;
   justify-content: space-between;
+  background-color: red;
   padding: 16px 32px;
-  background-color: var(--color-neutral-900);
-  border: 1px var(--color-neutral-800) solid;
-  box-shadow: 0 16px 32px rgba(23, 23, 23, 0.4);
-}
-
-.navbar-list {
-  display: flex;
-  list-style-type: none;
-  gap: 16px;
-}
-
-.navbar-list-button {
-  background-color: var(--color-neutral-800);
-  padding: 12px;
-  border: 1px var(--color-neutral-700) solid;
-  border-radius: 12px;
-  transition: 0.4s;
-}
-
-.navbar-list-button:hover {
-  background-color: var(--color-rose-500);
-  border-color: var(--color-rose-400);
-  box-shadow: 0px 0px 4px 0px rgba(255, 32, 86, 0.2);
-  cursor: pointer;
-  transition: 0.2s ease-in;
-  color: var(--color-neutral-50);
-  transform: scale(1.02) translateY(-1px);
-  font-weight: 500;
-}
-
-.module-first {
-  display: flex;
-  margin: 32px 128px;
-  gap: 32px;
-  justify-content: space-between;
-}
-
-.module-first-left {
-  flex-shrink: 2;
   flex-wrap: wrap;
-  min-width: 130px;
+  gap: 1.5rem;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.5rem;
+}
+
+.index-header-left {
+  flex: 0 0;
+}
+
+.index-header-right ul {
+  gap: 1.5rem;
+  flex: 1 1;
+}
+
+/* FIrst section */
+.first-section {
+  background-color: blue;
+  justify-content: space-between;
+  padding: 32px;
+  flex-wrap: wrap;
+  gap: 4rem;
+}
+
+.first-section-left {
   display: flex;
   flex-direction: column;
-  gap: 32px;
-  justify-content: center;
-  flex-basis: 400px;
+  flex: 0 1 400px;
+  gap: 1rem;
 }
 
-.module-first-right {
-  flex-shrink: 0;
-  align-items: end;
+.signup {
+  flex: 0 1 40px;
+  width: 160px;
+  padding: 0.4rem;
 }
 
-.picture-first {
-  border-radius: 12px;
-  border: 1px var(--color-neutral-800) solid;
-  transition: 0.4s;
-  box-shadow: 0px 0px 8px 0px rgba(23, 23, 23, 0.6);
+.first-section-right {
+  display: flex;
 }
 
-.sign-up-index {
-  align-self: flex-start;
-  font-size: 16px;
-  padding: 12px 48px;
-  color: var(--color-neutral-100);
-  flex: 0 0;
+.first-section-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }

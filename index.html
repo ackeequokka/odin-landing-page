@@ -12,47 +12,52 @@
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
       rel="stylesheet"
     />
+
     <!-- CSS Link -->
     <link rel="stylesheet" href="./styles/style.css" />
   </head>
   <body>
+    <!-- Header -->
     <header class="index-header">
-      <h1 class="main-logo">
-        <span style="color: var(--color-neutral-100)">Awe</span
-        ><span style="color: var(--color-rose-500)">some</span>
-      </h1>
-      <nav class="navbar">
-        <ul class="navbar-list">
-          <li class="navbar-list-button">
-            <a href="index.html"></a>Exciting link
-          </li>
-          <li class="navbar-list-button">
-            <a href="index.html"></a>Magic link
-          </li>
-          <li class="navbar-list-button">
-            <a href="index.html"></a>Just a link
-          </li>
-        </ul>
-      </nav>
+      <div class="index-header-left">
+        <h2>
+          <span class="logo-left logo">Awe</span
+          ><span class="logo-right logo">some</span>
+        </h2>
+      </div>
+      <div class="index-header-right">
+        <nav>
+          <ul>
+            <li><a href="index.html" class="index-header-link">Link</a></li>
+            <li><a href="index.html" class="index-header-link">Link</a></li>
+            <li><a href="index.html" class="index-header-link">Link</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
-    <div class="module-first">
-      <div class="module-first-left">
-        <h2>This website is awesome</h2>
-        <p>
+
+    <div class="first-section">
+      <div class="first-section-left">
+        <h1 class="heading-section-one">This website is awesome</h1>
+        <p class="text-section-one">
           This website has some subtext that goes here under the main title.
           It's a smaller font and the color is lower contrast
         </p>
-        <button class="sign-up-index navbar-list-button">Sign up</button>
+        <button class="signup">Sign up</button>
       </div>
-      <div class="module-first-right">
+      <div class="first-section-right">
         <img
-          class="picture-first"
-          src="https://picsum.photos/550/250"
+          src="https://picsum.photos/500/300"
           alt="A random image from Lorem Picsum - random placeholder photos generator"
-          width="550"
-          height="250"
+          class="main-image"
+          width="500px"
+          height="300px"
         />
       </div>
     </div>
+    <div class="second-section"></div>
+    <div class="third-section"></div>
+    <div class="fourth-section"></div>
+    <footer class="index-footer"></footer>
   </body>
 </html>
