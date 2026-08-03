@@ -18,6 +18,7 @@ body {
   display: flex;
   flex-direction: column;
   font-family: Inter, Roboto, sans-serif;
+  background-color: var(--color-neutral-50);
 }
 
 /* Flex */
@@ -30,17 +31,40 @@ body {
   align-items: center;
 }
 
+/* More flex */
+.first-section-left,
+.first-section-right,
+.second-section,
+.second-section-up,
+.second-section-down,
+.section-two-card {
+  display: flex;
+}
+
 .index-header {
   justify-content: space-between;
-  background-color: red;
+  background-color: var(--color-neutral-200);
   padding: 16px 32px;
   flex-wrap: wrap;
   gap: 1.5rem;
+  border-bottom: 1px var(--color-neutral-300) solid;
+}
+
+.index-header a {
+  color: var(--color-neutral-950);
 }
 
 /* Logo */
 .logo {
   font-size: 1.5rem;
+}
+
+.logo-left {
+  color: var(--color-rose-600);
+}
+
+.logo-right {
+  color: var(--color-neutral-950);
 }
 
 .index-header-left {
@@ -52,9 +76,9 @@ body {
   flex: 1 1;
 }
 
-/* FIrst section */
+/* First section */
 .first-section {
-  background-color: blue;
+  background-color: var(--color-neutral-50);
   justify-content: space-between;
   padding: 32px;
   flex-wrap: wrap;
@@ -62,10 +86,28 @@ body {
 }
 
 .first-section-left {
-  display: flex;
   flex-direction: column;
   flex: 0 1 400px;
   gap: 1rem;
+}
+
+.text-section-one {
+  color: var(--color-neutral-800);
+}
+
+.signup {
+  border: 1px var(--color-neutral-300) solid;
+  border-radius: 8px;
+  background-color: var(--color-neutral-100);
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  transition: ease-out 0.4s;
+}
+
+.main-image {
+  border-radius: 8px;
+  border: 1px var(--color-neutral-300) solid;
 }
 
 .signup {
@@ -74,12 +116,65 @@ body {
   padding: 0.4rem;
 }
 
-.first-section-right {
-  display: flex;
-}
-
 .first-section-right img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+}
+
+.second-section {
+  flex-direction: column;
+  gap: 1.5rem;
+  background-color: var(--color-rose-600);
+  padding: 32px;
+}
+
+.second-section {
+  color: var(--color-neutral-50);
+}
+
+.card-image {
+  border-radius: 8px;
+  border: 1px var(--color-rose-700) solid;
+}
+
+.second-section-up {
+  flex-direction: row;
+  justify-content: center;
+}
+
+.second-section-down {
+  flex-direction: row;
+  justify-content: center;
+  gap: 4rem;
+  flex-wrap: wrap;
+  font-weight: 500;
+}
+
+.section-two-card {
+  flex-direction: column;
+  flex-basis: 200px;
+  gap: 0.4rem;
+  text-align: center;
+}
+
+.third-section {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-neutral-50);
+  max-width: 1000px;
+  align-self: center;
+  padding: 16px 64px;
+  gap: 0.4rem;
+  font-size: 20px;
+  padding: 32px;
+}
+
+.third-section p em {
+  color: var(--color-neutral-800);
+}
+
+.third-section p strong {
+  display: flex;
+  justify-content: end;
+  color: var(--color-neutral-900);
 }
